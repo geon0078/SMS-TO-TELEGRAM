@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew:*)",
+      "Bash(gradle:*)",
+      "Bash(curl:*)",
+      "Bash(java:*)",
+      "Bash(adb install:*)",
+      "Bash(adb shell:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

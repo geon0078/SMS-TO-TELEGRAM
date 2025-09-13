@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">SMS to Telegram</string>
+    
+    <!-- 메인 화면 -->
+    <string name="telegram_bot_setup">텔레그램 봇 설정</string>
+    <string name="bot_token_hint">봇 토큰</string>
+    <string name="bot_token_helper">@BotFather에서 받은 토큰을 입력하세요</string>
+    <string name="chat_id_hint">채팅방 ID</string>
+    <string name="chat_id_helper">@userinfobot에서 확인한 Chat ID를 입력하세요</string>
+    <string name="test_connection">연결 테스트</string>
+    
+    <!-- 모니터링 상태 -->
+    <string name="monitoring_status">모니터링 상태</string>
+    <string name="enable_sms_monitoring">SMS 모니터링 활성화</string>
+    <string name="status_active">상태: 활성화됨</string>
+    <string name="status_inactive">상태: 비활성화됨</string>
+    <string name="status_error">상태: 오류 발생</string>
+    
+    <!-- 권한 설정 -->
+    <string name="permission_setup">권한 설정</string>
+    <string name="request_sms_permission">SMS 권한 요청</string>
+    <string name="disable_battery_optimization">배터리 최적화 해제</string>
+    
+    <!-- 로그 -->
+    <string name="recent_activity">최근 활동</string>
+    <string name="clear_log">로그 지우기</string>
+    
+    <!-- 메시지 -->
+    <string name="app_started">앱이 시작되었습니다.</string>
+    <string name="connection_test_success">✅ 텔레그램 연결 테스트 성공!</string>
+    <string name="connection_test_failed">❌ 텔레그램 연결 테스트 실패</string>
+    <string name="sms_permission_granted">✅ SMS 권한이 허용되었습니다</string>
+    <string name="sms_permission_denied">❌ SMS 권한이 거부되었습니다</string>
+    <string name="monitoring_started">📱 SMS 모니터링이 시작되었습니다</string>
+    <string name="monitoring_stopped">⏹️ SMS 모니터링이 중지되었습니다</string>
+    <string name="sms_received">📩 SMS 수신: %1$s</string>
+    <string name="telegram_sent">📤 텔레그램 전송 완료</string>
+    <string name="telegram_failed">❌ 텔레그램 전송 실패</string>
+    
+    <!-- 에러 메시지 -->
+    <string name="error_empty_token">봇 토큰을 입력해주세요</string>
+    <string name="error_empty_chat_id">채팅방 ID를 입력해주세요</string>
+    <string name="error_invalid_token">올바르지 않은 봇 토큰입니다</string>
+    <string name="error_invalid_chat_id">올바르지 않은 채팅방 ID입니다</string>
+    <string name="error_network">네트워크 연결을 확인해주세요</string>
+    
+    <!-- 알림 -->
+    <string name="notification_channel_name">SMS 모니터링</string>
+    <string name="notification_channel_description">SMS 수신 모니터링 서비스</string>
+    <string name="notification_title">SMS to Telegram 실행 중</string>
+    <string name="notification_text">SMS를 모니터링하고 있습니다</string>
+</resources>

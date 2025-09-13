@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- 앱 컬러 팔레트 -->
+    <color name="primary_color">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="accent_color">#FF4081</color>
+    
+    <!-- 상태 컬러 -->
+    <color name="status_active">#4CAF50</color>
+    <color name="status_inactive">#F44336</color>
+    <color name="status_warning">#FF9800</color>
+    
+    <!-- 텍스트 컬러 -->
+    <color name="status_text">#FFFFFF</color>
+    <color name="log_text">#424242</color>
+    <color name="log_background">#F5F5F5</color>
+    
+    <!-- 배경 컬러 -->
+    <color name="background_light">#FAFAFA</color>
+    <color name="surface_color">#FFFFFF</color>
+</resources>
